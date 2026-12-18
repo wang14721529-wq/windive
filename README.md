@@ -5,6 +5,8 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
+![windive preview](docs/preview.png)
+
 A **Windows-first**, lightweight, open-source real-time computer-use agent, **MCP server**, and **Reaction Time / Perception FPS benchmark suite** — inspired by the wave of low-latency real-time desktop agents (Skydive, Freefall, Opensky), built from scratch in clean Python with zero vendor lock-in.
 
 ## Why windive?

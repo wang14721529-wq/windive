@@ -9,6 +9,7 @@ description = "Windows-first real-time computer-use agent with per-line streamin
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
+authors = [{ name = "wang14721529-wq" }]
 keywords = ["computer-use", "desktop-agent", "mcp", "vision", "windows", "benchmark", "automation", "ollama"]
 classifiers = [
   "License :: OSI Approved :: MIT License",
@@ -19,6 +20,11 @@ classifiers = [
   "Topic :: Scientific/Engineering :: Artificial Intelligence",
 ]
 dependencies = ["Pillow>=10.0"]
+
+[project.urls]
+Homepage = "https://github.com/wang14721529-wq/windive"
+Repository = "https://github.com/wang14721529-wq/windive"
+Issues = "https://github.com/wang14721529-wq/windive/issues"
 
 [project.optional-dependencies]
 dev = ["pytest>=7"]

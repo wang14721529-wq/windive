@@ -2,6 +2,8 @@
 
 [English](README.md) | **简体中文**
 
+![windive preview](docs/preview.png)
+
 一个 **Windows 优先**、轻量化、无厂商锁定的开源实时桌面操控智能体、**MCP Server** 与 **延迟/感知速度（Latency / FPS）基准评测套件**。受 Skydive / Freefall / Opensky 等新一代低延迟 Computer-Use 工具启发，从零用纯 Python 编写（仅依赖 Pillow）。
 
 ## 核心特性
