@@ -132,8 +132,9 @@ def test_incremental_parser_emits_before_stream_ends():
 
 def test_local_verbs_dry_run():
     assert resolve_app_command("notepad", platform="win32") == ["notepad.exe"]
+    assert resolve_app_command("notepad", platform="linux") == ["gedit"]
     r1 = dispatch_local_verb("open notepad", dry_run=True)
-    assert r1.handled and r1.ok and "notepad.exe" in r1.message
+    assert r1.handled and r1.ok and "[dry-run] launch" in r1.message
     r2 = dispatch_local_verb("wait 50", dry_run=True)
     assert r2.handled and r2.ok
     r3 = dispatch_local_verb("click the green button", dry_run=True)
@@ -314,7 +315,7 @@ def test_mcp_stdio_roundtrip():
 
 def test_cli_verb_and_bench(tmp_path, capsys):
     assert main(["verb", "open", "notepad", "--dry-run"]) == 0
-    assert "notepad" in capsys.readouterr().out
+    assert "[dry-run] launch" in capsys.readouterr().out
     out_json = tmp_path / "bench.json"
     assert main(["bench", "--mock", "--reaction-trials", "2", "--perception-trials", "2", "--json", str(out_json)]) == 0
     data = json.loads(out_json.read_text(encoding="utf-8"))
