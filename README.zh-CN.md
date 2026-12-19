@@ -60,6 +60,8 @@ windive run "打开设置检查更新" --api-base http://127.0.0.1:11434/v1 --mo
 
 ### 3. 作为 MCP Server 接入编辑器 / CLI
 
+可在 [Glama MCP Server 页面](https://glama.ai/mcp/servers/wang14721529-wq/windive) 查看工具列表、质量评分，或通过 MCP Inspector 在线试用。
+
 ```json
 {
   "mcpServers": {

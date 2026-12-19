@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/wang14721529-wq/windive/actions/workflows/ci.yml/badge.svg)](https://github.com/wang14721529-wq/windive/actions)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Glama MCP Server](https://glama.ai/mcp/servers/wang14721529-wq/windive/badge)](https://glama.ai/mcp/servers/wang14721529-wq/windive)
 
 **English** | [简体中文](README.zh-CN.md)
 
@@ -74,6 +75,8 @@ windive run "Open Settings and check Windows Update" --api-base http://127.0.0.1
 ```
 
 ### 3. Connect as an MCP Server
+
+Browse `windive`'s tools, quality score, and test it with [MCP Inspector on Glama](https://glama.ai/mcp/servers/wang14721529-wq/windive) before installing.
 
 Add to your MCP client (Cursor, Claude Code, Codex CLI):
 
