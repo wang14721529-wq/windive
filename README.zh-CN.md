@@ -1,5 +1,10 @@
 # windive
 
+[![CI](https://github.com/wang14721529-wq/windive/actions/workflows/ci.yml/badge.svg)](https://github.com/wang14721529-wq/windive/actions)
+[![PyPI](https://img.shields.io/pypi/v/windive.svg)](https://pypi.org/project/windive/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Glama MCP Server](https://glama.ai/mcp/servers/wang14721529-wq/windive/badge)](https://glama.ai/mcp/servers/wang14721529-wq/windive)
+
 [English](README.md) | **简体中文**
 
 ![windive demo](docs/demo.gif)
@@ -25,6 +30,8 @@
 需要 Python 3.9+（仅依赖 `Pillow`）：
 
 ```bash
+pip install windive
+# 或从源码安装
 pip install .
 # 开发与测试
 pip install -e ".[dev]"
@@ -85,6 +92,14 @@ windive run "打开设置检查更新" --api-base http://127.0.0.1:11434/v1 --mo
 pip install -e ".[dev]"
 pytest -q
 ```
+
+## 路线图（Roadmap）
+
+对应追踪于 [GitHub Issues](https://github.com/wang14721529-wq/windive/issues)：
+
+- [#1](https://github.com/wang14721529-wq/windive/issues/1) — 发布多模型 Reaction & Perception 实测基准表（Ollama / OpenAI 兼容接口）
+- [#2](https://github.com/wang14721529-wq/windive/issues/2) — 可选的 `--dry-run` 穿透式屏幕落点预览准星
+- [#3](https://github.com/wang14721529-wq/windive/issues/3) — 补充 macOS（Quartz）与 Linux（`xdotool`/`ydotool`）原生 `InputBackend` 适配器
 
 ## 许可证
 

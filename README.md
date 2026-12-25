@@ -1,6 +1,7 @@
 # windive
 
 [![CI](https://github.com/wang14721529-wq/windive/actions/workflows/ci.yml/badge.svg)](https://github.com/wang14721529-wq/windive/actions)
+[![PyPI](https://img.shields.io/pypi/v/windive.svg)](https://pypi.org/project/windive/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Glama MCP Server](https://glama.ai/mcp/servers/wang14721529-wq/windive/badge)](https://glama.ai/mcp/servers/wang14721529-wq/windive)
 
@@ -31,6 +32,8 @@ Most real-time computer-use tools target macOS first, lock you into one cloud pr
 Requires Python 3.9+ and `Pillow` (only runtime dependency).
 
 ```bash
+pip install windive
+# or from source
 pip install .
 # development & tests
 pip install -e ".[dev]"
@@ -114,6 +117,14 @@ Remove `--dry-run` when you want live desktop control.
 pip install -e ".[dev]"
 pytest -q
 ```
+
+## Roadmap
+
+Tracked in [GitHub Issues](https://github.com/wang14721529-wq/windive/issues):
+
+- [#1](https://github.com/wang14721529-wq/windive/issues/1) — Publish reproducible multi-model Reaction & Perception benchmark table (Ollama / OpenAI-compatible APIs)
+- [#2](https://github.com/wang14721529-wq/windive/issues/2) — Optional click-through dry-run visual reticle overlay
+- [#3](https://github.com/wang14721529-wq/windive/issues/3) — Cross-platform native `InputBackend` adapters for macOS (Quartz) and Linux (`xdotool`/`ydotool`)
 
 ## License
 
